@@ -6,7 +6,7 @@ Objective: Creating repository , Installation of webstorm.
 
 Explanation:
 
-Webstorm
+Webstorm Installation and creating a project named ICP1
 
 ![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/ICP1/Documentation/1.PNG)
 
