@@ -4,3 +4,7 @@
 # Objective:Mean Stack
 # Impplementation:
 Outputs:
+
+![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/ICP7/Documentation/1.JPG)
+
+![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/ICP7/Documentation/2.JPG)
