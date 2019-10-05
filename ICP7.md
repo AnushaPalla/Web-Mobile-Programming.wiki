@@ -8,3 +8,7 @@ Outputs:
 ![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/ICP7/Documentation/1.JPG)
 
 ![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/ICP7/Documentation/2.JPG)
+
+![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/ICP7/Documentation/3.JPG)
+
+![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/ICP7/Documentation/4.JPG)
