@@ -37,68 +37,67 @@ For student web application we need to store the student details. For this, we u
 7.	About page.
 8.	Calendar page.
 
-**## Demo :**
-
+### ** Demo :**
 Paste Video link here
 Source code :
 Paste source code link here
 Screenshots :
 
-Web Pages :
-1.	Login Page
+## **Web Pages :**
+### **1.	Login Page**
 
 ![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/LAB1/Documentation/1.JPG)
  
-2. Validation for Login Page
+### **2. Validation for Login Page**
 
 ![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/LAB1/Documentation/2.JPG)
  
-3. Registration Page
+### **3. Registration Page**
 
 ![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/LAB1/Documentation/3.JPG)
  
 
-4. Registration Page with error message
+### **4. Registration Page with error message**
 
 ![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/LAB1/Documentation/4.JPG)
 
-5.Success message after new user registration 
+### **5.Success message after new user registration **
 
 ![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/LAB1/Documentation/4.1.JPG)
  
-6. Landing page after successful login
+### **6. Landing page after successful login**
 
 ![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/LAB1/Documentation/5.JPG)
 
-7. Profile page
+### **7. Profile page**
 
 ![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/LAB1/Documentation/6.JPG)
 
-8. Edit page where user can edit details
+### **8. Edit page where user can edit details**
 
 ![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/LAB1/Documentation/7.JPG)
 
-9. User details after successful edit
+### **9. User details after successful edit**
 
 ![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/LAB1/Documentation/8.JPG)
 
-10. Course page which will display courses in which user had enrolled
+### **10. Course page which will display courses in which user had enrolled**
 
 ![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/LAB1/Documentation/9.JPG)
 
-11. Alert message if user try to enroll to already enrolled courses
+### **11. Alert message if user try to enroll to already enrolled courses**
  
 ![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/LAB1/Documentation/10.JPG)
 
-12. If user enroll to new course then alert message "Enrolled successful" will pop up
+### **12. If user enroll to new course then alert message "Enrolled successful" will pop up**
 
 ![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/LAB1/Documentation/11.JPG)
 
-13. About us page
+### **13. About us page**
 
 ![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/LAB1/Documentation/12.JPG)
 
-**## Code explanation:** 
+## **Code explanation:**
 
 ### **1. Login Page and Registration Page**
 
