@@ -38,10 +38,14 @@ For student web application we need to store the student details. For this, we u
 8.	Calendar page.
 
 ### **Demo :**
-Paste Video link here
-Source code :
-Paste source code link here
-Screenshots :
+
+https://drive.google.com/open?id=1C0tLkzanZjmq-seBtSHWtEWeJ4hwS2cd
+
+### **Source code :**
+
+https://github.com/AnushaPalla/Web-Mobile-Programming/tree/master/LAB1/Source
+
+
 
 ## **Web Pages :**
 ### **1.	Login Page**
