@@ -50,13 +50,16 @@ Web Pages :
 ![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/LAB1/Documentation/1.JPG)
  
 2. Validation for Login Page
+
 ![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/LAB1/Documentation/2.JPG)
  
 3. Registration Page
+
 ![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/LAB1/Documentation/3.JPG)
  
 
 4. Registration Page with error message
+
 ![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/LAB1/Documentation/4.JPG)
 
 ![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/LAB1/Documentation/4.1.JPG)
