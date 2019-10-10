@@ -37,7 +37,7 @@ For student web application we need to store the student details. For this, we u
 7.	About page.
 8.	Calendar page.
 
-### ** Demo :**
+### **Demo :**
 Paste Video link here
 Source code :
 Paste source code link here
@@ -61,7 +61,7 @@ Screenshots :
 
 ![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/LAB1/Documentation/4.JPG)
 
-### **5.Success message after new user registration **
+### **5.Success message after new user registration**
 
 ![](https://github.com/AnushaPalla/Web-Mobile-Programming/blob/master/LAB1/Documentation/4.1.JPG)
  
